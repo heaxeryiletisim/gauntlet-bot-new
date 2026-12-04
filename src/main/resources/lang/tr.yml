@@ -1,0 +1,12 @@
+prefix: "<gray>[<gold>Gauntlet</gold>]</gray> "
+help:
+  header: "<yellow>Gauntlet Bot komutları:"
+  language: "<white>/gauntlet language [dil]</white> <gray>- dilini değiştir"
+players-only: "<red>Bu komutu sadece oyuncular kullanabilir."
+no-permission: "<red>Bunu yapmak için yetkin yok."
+unknown-command: "<red>Bilinmeyen komut. <white>/<label> help</white> yaz."
+language:
+  current: "<gray>Dilin: <white><language>"
+  usage: "<gray>Kullanım: <white>/gauntlet language [dil]</white>. Mevcut diller: <white><languages>"
+  unknown: "<red>Bilinmeyen dil '<input>'. Mevcut diller: <white><languages>"
+  changed: "<green>Dil <white><language></white> olarak ayarlandı."

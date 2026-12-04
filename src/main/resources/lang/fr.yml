@@ -1,0 +1,12 @@
+prefix: "<gray>[<gold>Gauntlet</gold>]</gray> "
+help:
+  header: "<yellow>Commandes de Gauntlet Bot :"
+  language: "<white>/gauntlet language [langue]</white> <gray>- changer de langue"
+players-only: "<red>Seuls les joueurs peuvent utiliser cette commande."
+no-permission: "<red>Vous n'avez pas la permission de faire cela."
+unknown-command: "<red>Commande inconnue. Utilisez <white>/<label> help</white>."
+language:
+  current: "<gray>Votre langue : <white><language>"
+  usage: "<gray>Utilisation : <white>/gauntlet language [langue]</white>. Disponibles : <white><languages>"
+  unknown: "<red>Langue inconnue '<input>'. Disponibles : <white><languages>"
+  changed: "<green>Langue définie sur <white><language></white>."
